@@ -2,13 +2,11 @@
  * Determines whether the given character sequence contains at least one
  * non-whitespace character.
  *
- * @param str the character sequence to check, or {@code null}
- * @return {@code true} if the sequence is non-null and contains at least
- *         one non-whitespace character; {@code false} otherwise
+ * @param str the character sequence to check; may be {@code null}
+ * @return {@code true} if the sequence is non-null and contains at least one
+ *         non-whitespace character; {@code false} otherwise
  */
 
-
-@Contract("null -> false")
 	public static boolean hasText(@Nullable CharSequence str) {
 		if (str == null) {
 			return false;
