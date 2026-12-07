@@ -1,6 +1,4 @@
-source:
-
-
+source:https://github.com/google/guava/blob/master/guava/src/com/google/common/base/Strings.java?utm_source=chatgpt.com#L216-L279
 
 /**
    * Returns the given {@code template} string with each occurrence of {@code "%s"} replaced with
