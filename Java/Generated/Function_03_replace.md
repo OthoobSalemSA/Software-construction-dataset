@@ -1,10 +1,12 @@
 /**
- * Replaces all occurrences of the specified substring in the input string with a replacement string.
+ * Replaces all occurrences of the specified substring in the input string
+ * with the given replacement string.
  *
- * @param inString the input string to search
+ * @param inString   the input string to search
  * @param oldPattern the substring to be replaced
  * @param newPattern the replacement string, or {@code null} to leave the input unchanged
- * @return the resulting string with all occurrences replaced, or the original input if no replacement is performed
+ * @return the resulting string with all occurrences replaced, or the original
+ *         input string if no replacement is performed
  */
 public static String replace(String inString, String oldPattern, @Nullable String newPattern) {
     if (!hasLength(inString) || !hasLength(oldPattern) || newPattern == null) {
