@@ -1,15 +1,13 @@
 /**
  * Returns a string consisting of the specified string repeated a given number of times.
  *
- * @param string the string to repeat
- * @param count the number of times to repeat the string
- * @return the repeated string, or an empty string if {@code count} is zero
- * @throws NullPointerException if {@code string} is null
- * @throws IllegalArgumentException if {@code count} is negative
+ * @param string the string to repeat; must not be null
+ * @param count the number of times to repeat the string; must be non-negative
+ * @return the repeated string, or an empty string if count is zero
+ * @throws IllegalArgumentException if count is negative
  * @throws ArrayIndexOutOfBoundsException if the resulting string exceeds the maximum array size
  */
-@InlineMe(replacement = "string.repeat(count)")
-@InlineMeValidationDisabled("Java 11+ API only")
+
 public static String repeat(String string, int count) {
   checkNotNull(string);
 
