@@ -1,3 +1,4 @@
+```python
 # Function 07: `nodelist_to_text`
 
 ```python
@@ -23,4 +24,5 @@ def nodelist_to_text(self, nodelist):
         s = s.replace('$', '');
 
     return s
+```
 ```

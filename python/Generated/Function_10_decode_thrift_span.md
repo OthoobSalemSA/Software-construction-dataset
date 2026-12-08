@@ -1,3 +1,4 @@
+```python
 # Function 10: `decode_thrift_span`
 
 ``` python
@@ -55,4 +56,5 @@ def _decode_thrift_span(self, thrift_span):
         annotations=annotations,
         tags=tags,
     )
+```
 ```

@@ -1,3 +1,4 @@
+```python
 # Function 08: `add_column`
 
 ``` python
@@ -26,4 +27,5 @@ def add_column(self, name, f_or_array):
     else:
         raise ValueError("functions not yet implemented")
     self._save_assign_expression(name, Expression(self, name))
+```
 ```

@@ -1,3 +1,4 @@
+```python
 # Function 09: `check_log_config`
 
 ``` python
@@ -63,4 +64,5 @@ def check_log_config(self):
             self.log_stdout = (self.log_stdout, logging.INFO)
         if isinstance(self.log_stdout, int):
             self.log_stdout = ('STDOUT', self.log_stdout)
+```
 ```
